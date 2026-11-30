@@ -1,8 +1,8 @@
 {
   "publication_name": "stock_inc",
   "author": {
-    "name": "武田 峻一",
-    "github": "Shunichi-Takeda"
+    "name": "吉澤",
+    "github": "shogo-yoshizawa-stock"
   },
   "footer": {
     "utm_params": {
@@ -22,7 +22,7 @@
         "base_url": "https://www.stock-inc.co.jp/recruit/"
       }
     },
-    "template": "---\n\n本記事は [Stock Tech Blog](https://zenn.dev/p/stock_inc) の記事です。株式会社Stockは、チームの情報を最も簡単に管理できる [Stock]({stock_url}) と、ナレッジを育て企業ポテンシャルを開放する [ナレカン]({narekan_url}) の2プロダクトを開発しています。\n\n一緒に開発するエンジニアを探しています → [採用情報]({recruit_url})\n\n著者: {author_name}（[@{author_github}](https://github.com/{author_github})／株式会社Stock CTO）\n"
+    "template": "---\n\n本記事は [Stock Tech Blog](https://zenn.dev/p/stock_inc) の記事です。株式会社Stockは、チームの情報を最も簡単に管理できる [Stock]({stock_url}) と、ナレッジを育て企業ポテンシャルを開放する [ナレカン]({narekan_url}) の2プロダクトを開発しています。\n\n一緒に開発するエンジニアを探しています → [採用情報]({recruit_url})\n\n著者: {author_name}（[@{author_github}](https://github.com/{author_github})／株式会社Stock エンジニア）\n"
   },
   "category_to_type": {
     "engineering": "tech",

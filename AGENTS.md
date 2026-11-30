@@ -24,7 +24,7 @@
 ## 2. ディレクトリ構成
 
 ```
-cto-tech-blog/                 # 本リポジトリ（public・Zenn 連携先）
+stock-tech-blog/                 # 本リポジトリ（public・Zenn 連携先）
 ├── AGENTS.md              # 本ファイル（AIエージェント向け運用ガイド）
 ├── README.md              # リポジトリ概要
 ├── PUBLISHING.md          # Zenn 公開フロー（変換・レビュー・公開の手順）

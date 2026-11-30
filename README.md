@@ -1,6 +1,6 @@
 # Stock Tech Blog
 
-株式会社Stock CTO・武田峻一が執筆する技術記事のリポジトリです。記事は Zenn Publication [stock_inc](https://zenn.dev/p/stock_inc) に公開されます。
+株式会社Stock メンバーが執筆する技術記事のリポジトリです。記事は Zenn Publication [stock_inc](https://zenn.dev/p/stock_inc) に公開されます。
 
 ## 構成
 

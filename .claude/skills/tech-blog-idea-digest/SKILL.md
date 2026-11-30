@@ -125,7 +125,7 @@ description: 直近のClaude Codeセッション履歴（デフォルト：こ�
 ### 4-2. 命名・Frontmatter（`AGENTS.md` §3, §4）
 - ファイル名: `YYYY-MM-DD_slug.md`（`YYYY-MM-DD` は作成日、`slug` は英数字ケバブケース）。
 - Frontmatter は各テンプレート準拠。既定値:
-  - `author: "武田 峻一"` / `author_github: "Shunichi-Takeda"`
+  - `author: "吉澤"` / `author_github: "shogo-yoshizawa-stock"`
   - `date` は本日、`stage` は作成先に対応、`category`/`tags` は §6 の体系から選ぶ
 
 ### 4-3. 記事の質基準：「仕組み」と「具体」を最優先で書く ← Tech Blog読者が最も求める点

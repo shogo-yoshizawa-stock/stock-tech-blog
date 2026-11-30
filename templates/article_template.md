@@ -1,8 +1,8 @@
 ---
 title: "記事タイトル"
 slug: "url-friendly-slug"
-author: "武田 峻一"
-author_github: "Shunichi-Takeda"
+author: "吉澤"
+author_github: "shogo-yoshizawa-stock"
 date: "YYYY-MM-DD"
 updated: "YYYY-MM-DD"
 stage: "draft"
@@ -78,5 +78,5 @@ Zenn は HTML を解釈しないため、コメントがそのまま読者に表
 
 ---
 
-> **著者**: 武田 峻一（[@Shunichi-Takeda](https://github.com/Shunichi-Takeda)）
-> Stock社 CTO
+> **著者**: 吉澤（[@shogo-yoshizawa-stock](https://github.com/shogo-yoshizawa-stock)）
+> Stock社 エンジニア
