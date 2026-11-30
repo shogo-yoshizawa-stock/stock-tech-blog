@@ -34,7 +34,7 @@ Zenn の GitHub 連携は **`articles/` 直下の `*.md` だけ**を記事とし
 | 項目 | 状態 |
 |---|---|
 | 連携アカウント | Zenn アカウント「株式会社Stock」（Publication **Stock Tech Blog** = `stock_inc` に所属） |
-| 連携リポジトリ | `Shunichi-Takeda/cto-tech-blog`（本リポジトリ） |
+| 連携リポジトリ | `shogo-yoshizawa-stock/stock-tech-blog`（本リポジトリ） |
 | デプロイ対象ブランチ | `main` — main への merge が公開トリガー |
 | PRで下書きデプロイ | **有効**（PRのブランチが下書きとしてデプロイされる。§2.1） |
 | プラン | 無料（PRバナー等の Pro 機能は使えない） |
